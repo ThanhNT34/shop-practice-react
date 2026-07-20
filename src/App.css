@@ -31,8 +31,8 @@ body {
 }
 
 .Header {
+  flex: 0 0 100px;
   width: 100%;
-  height: 300px;
   background-color: darkred;
   display: flex;
   justify-content: center;
@@ -48,9 +48,17 @@ body {
 }
 
 .ProductList {
+  flex: 1;
   background-color: #f4f4f4;
   display: flex;
   flex-direction: row;
   gap: 5px;
   flex-wrap: wrap;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
 }

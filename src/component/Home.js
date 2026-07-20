@@ -22,7 +22,7 @@ function Home() {
   }, []);
 
   const onAddProduct = (id) => {
-    
+
   };
 
   return (
@@ -43,15 +43,15 @@ function Home() {
                 alt={prod.title}
               />
               <CardContent className="product-caption">
-                <Typography gutterBottom variant="h5" component="div">
+                <Typography gutterBottom variant="h5" component="div" sx={{ height: 100, overflow: 'auto' }}>
                   {prod.title}
                 </Typography>
-                <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+                <Typography variant="body2" sx={{ color: 'text.secondary', height: 200, overflow: 'auto' }}>
                   {prod.description}
                 </Typography>
               </CardContent>
-              <Button className="btnDelProduct" variant="contained" onClick={() => onAddProduct(prod.id)}>Thêm sản phẩm</Button>
             </CardActionArea>
+            <Button className="btnDelProduct" variant="contained" onClick={() => onAddProduct(prod.id)}>Thêm sản phẩm</Button>
           </Card>
         ))}
       </div>
